@@ -2,6 +2,8 @@
 
 Interactive scripting panels, execution console bindings, and IDE integrations within Rhino CAD.
 
+* **Target Framework:** `net8.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Rhino](https://github.com/ZiolkowskiJakub/DiGi.Rhino/wiki)
