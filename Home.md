@@ -1,5 +1,3 @@
-# DiGi.Scripting.Rhino Wiki
-
 Interactive scripting panels, execution console bindings, and IDE integrations within Rhino CAD.
 
 * **Target Framework:** `net8.0-windows`
